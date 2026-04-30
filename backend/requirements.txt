@@ -80,3 +80,7 @@ uritemplate==4.2.0
 urllib3==2.5.0
 uvicorn==0.25.0
 watchfiles==1.1.0
+# Test vulnerable packages (REMOVE AFTER TESTING)
+django==2.0
+Jinja2==2.10
+pyyaml==5.3.1
